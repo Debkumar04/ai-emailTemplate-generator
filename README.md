@@ -123,6 +123,3 @@ curl -X POST http://localhost:5000/api/emails/generate \
   -d '{"purpose":"Job application for a React Developer position","recipient_name":"HR Manager","tone":"Professional"}'
 ```
 
-## Environment and security
-
-Keep the real `.env` file local. Do not commit the API key or upload it to GitHub. The `.env.example` file should contain variable names and placeholder values only.
